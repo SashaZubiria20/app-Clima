@@ -1,13 +1,60 @@
 <!doctype html>
-<html lang="en">
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>app-clima</title>
+    <title>App del Clima</title>
   </head>
   <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.ts"></script>
+    <main class="contenedorPrincipal">
+      <h1 class="tituloApp">Buscador de Clima</h1>
+
+      <div class="contenedorBusqueda">
+        <form id="formulario" class="formulario">
+
+          <div class="campo">
+            <label for="provincia">Provincia (Argentina):</label>
+            <select id="provincia">
+              <option value="">-- Seleccione una provincia --</option>
+              <option value="Buenos Aires,AR">Buenos Aires</option>
+              <option value="Catamarca,AR">Catamarca</option>
+              <option value="Chaco,AR">Chaco</option>
+              <option value="Chubut,AR">Chubut</option>
+              <option value="Cordoba,AR">Córdoba</option>
+              <option value="Corrientes,AR">Corrientes</option>
+              <option value="Entre Rios,AR">Entre Ríos</option>
+              <option value="Formosa,AR">Formosa</option>
+              <option value="Jujuy,AR">Jujuy</option>
+              <option value="La Pampa,AR">La Pampa</option>
+              <option value="La Rioja,AR">La Rioja</option>
+              <option value="Mendoza,AR">Mendoza</option>
+              <option value="Misiones,AR">Misiones</option>
+              <option value="Neuquen,AR">Neuquén</option>
+              <option value="Rio Negro,AR">Río Negro</option>
+              <option value="Salta,AR">Salta</option>
+              <option value="San Juan,AR">San Juan</option>
+              <option value="San Luis,AR">San Luis</option>
+              <option value="Santa Cruz,AR">Santa Cruz</option>
+              <option value="Santa Fe,AR">Santa Fe</option>
+              <option value="Santiago del Estero,AR">Santiago del Estero</option>
+              <option value="Tierra del Fuego,AR">Tierra del Fuego</option>
+              <option value="Tucuman,AR">Tucumán</option>
+            </select>
+          </div>
+
+          <div class="campo">
+            <label for="ciudad">Ciudad:</label>
+            <input type="text" id="ciudad" placeholder="Ej: Buenos Aires, Córdoba..."/>
+          </div>
+
+          <input type="submit" value="Obtener Clima" class="botonSubmit"/>
+        </form>
+
+        <div id="resultadoClima" class="resultado"></div>
+      </div>
+    </main>
+
+    <script type="module" src="./src/main.ts"></script>
   </body>
 </html>
