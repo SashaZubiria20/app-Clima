@@ -4,5 +4,9 @@ export interface ClimaRespuesta {
         temp:number;
         temp_max:number;
         temp_min:number;
-    }
+    };
+    weather:{
+        icon:string;
+        description:string
+    }[];
 }

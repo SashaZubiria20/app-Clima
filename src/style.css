@@ -89,3 +89,70 @@ body {
     font-size: 0.8rem;
     color: rgb(247, 47, 47);
 }
+
+.tarjetaClima {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: linear-gradient(135deg, #0ea5e9, #0284c7);
+    color: var(--blanco);
+    padding: 30px;
+    border-radius: 12px;
+    margin-top: 20px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.2);
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+.nombreCiudad {
+    font-size: 2rem;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.tarjetaClima img {
+    width: 120px;
+    height: 120px;
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    margin: 10px 0;
+    filter: drop-shadow(0 4px 4px rgba(0, 0, 0, 0.1));
+}
+
+.temperaturaActual {
+    font-size: 4rem;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.descripcionClima {
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+    opacity: 0.9;
+}
+
+.contenedorMinMax {
+    display: flex;
+    gap: 20px;
+    font-size: 1.1rem;
+    background-color: rgba(255, 255, 255, 0.15);
+    padding: 10px 20px;
+    border-radius: 8px;
+}
+
+.minMax {
+    font-weight: 500;
+}
+
+
+@keyframes fadeIn {
+    from {
+    opacity: 0;
+    transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

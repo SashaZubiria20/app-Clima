@@ -19,7 +19,7 @@ form.addEventListener('submit', (e) =>{
         vacio.classList.add('vacio');
         form.prepend(vacio);
     }else{
-        fetch(`https://api.openweathermap.org/data/2.5/weather?q=${inputCiudad.value},${selectProvincia.value}&appid=${apiKey}`)
+        fetch(`https://api.openweathermap.org/data/2.5/weather?q=${inputCiudad.value},${selectProvincia.value}&appid=${apiKey}&lang=es`)
         .then(res => res.ok ? Promise.resolve(res) : Promise.reject(res))
         .then(res => res.json())
         .then((datos:ClimaRespuesta) => {
