@@ -14,11 +14,22 @@ form.addEventListener('submit', (e) =>{
     const ciudad = inputCiudad.value;
 
     if(provincia === '' || ciudad === ''){
+        const errorPrevio = form.querySelector('.vacio');
+        if (errorPrevio) {
+            errorPrevio.remove();
+        }
+
         const vacio = document.createElement('P');
         vacio.textContent = 'Debe completar los campos';
         vacio.classList.add('vacio');
         form.prepend(vacio);
+        return;
     }else{
+        const errorPrevio = form.querySelector('.vacio');
+        if (errorPrevio) {
+        errorPrevio.remove();
+        }
+
         fetch(`https://api.openweathermap.org/data/2.5/weather?q=${inputCiudad.value},${selectProvincia.value}&appid=${apiKey}&lang=es`)
         .then(res => res.ok ? Promise.resolve(res) : Promise.reject(res))
         .then(res => res.json())
